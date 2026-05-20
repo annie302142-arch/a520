@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="菲律賓暑期旅遊促銷 - 探索長灘島與巴拉望的完美度假。">
+    <title>菲律賓暑期大促 - 夢幻海島度假</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">PhilippineDreams</div>
+        <nav>
+            <ul>
+                <li><a href="#tours">熱門行程</a></li>
+                <li><a href="#survey">旅遊意見調查表</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>夢幻。菲律賓。</h1>
+        <p>今年暑假，與我們一起探索世界上最美麗的海灘。從清澈見底的藍水到壯麗的石灰岩景觀，菲律賓等著您來探索。</p>
+        <a href="#survey" class="btn-primary">立即報名參與調查</a>
+    </section>
+
+    <section id="tours">
+        <div class="section-title">
+            <h2>暑期精選促銷行程</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="tours-grid">
+            <div class="tour-card">
+                <div class="tour-img">
+                    <img src="assets/boracay_tour.png" alt="長灘島度假">
+                </div>
+                <div class="tour-content">
+                    <h3>【長灘島度假】藍天白雲 4日遊</h3>
+                    <p>漫步在著名的白沙灘，享受清澈的海水與絕美夕陽。包含水上活動與五星級酒店住宿。</p>
+                    <a href="#survey" class="btn-primary">了解詳情</a>
+                </div>
+            </div>
+            <div class="tour-card">
+                <div class="tour-img">
+                    <img src="assets/palawan_tour.png" alt="巴拉望秘境">
+                </div>
+                <div class="tour-content">
+                    <h3>【巴拉望秘境】愛妮島探險 5日遊</h3>
+                    <p>探索被選為世界最佳島嶼的巴拉望。乘船划過神秘洩湖，發現大自然的鬼斧神工。</p>
+                    <a href="#survey" class="btn-primary">了解詳情</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="survey">
+        <div class="section-title">
+            <h2>旅遊意見調查表</h2>
+            <p>填寫表單領取專屬暑期優惠代碼</p>
+            <div class="underline"></div>
+        </div>
+
+        <div class="form-container">
+            <form id="travelForm">
+                <div class="form-group-title">1. 個人資料</div>
+                <div class="form-row">
+                    <div class="field">
+                        <label for="name">姓名</label>
+                        <input type="text" id="name" name="name" placeholder="請輸入姓名" required>
+                    </div>
+                    <div class="field">
+                        <label for="phone">電話</label>
+                        <input type="tel" id="phone" name="phone" placeholder="例：0912345678" required>
+                        <span class="error-message" id="phoneError">請輸入有效的台灣電話號碼</span>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                        <span class="error-message" id="emailError">請輸入有效的 Email 地址</span>
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="address">聯絡地址</label>
+                    <input type="text" id="address" name="address" placeholder="請輸入聯絡地址" required>
+                </div>
+
+                <div class="form-group-title">2. 行程相關</div>
+                <div class="form-row">
+                    <div class="field">
+                        <label for="tour">想參加哪個行程？</label>
+                        <select id="tour" name="tour" required>
+                            <option value="">請選擇行程</option>
+                            <option value="boracay">長灘島度假 4日遊</option>
+                            <option value="palawan">巴拉望秘境 5日遊</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="date">預計參加日期</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="reason">參加行程的原因</label>
+                    <textarea id="reason" name="reason" rows="3" placeholder="請分享您選擇此行程的原因..." required></textarea>
+                </div>
+                <div class="field" style="margin-top: 20px;">
+                    <label for="suggestions">其他建議</label>
+                    <textarea id="suggestions" name="suggestions" rows="3" placeholder="對我們有任何建議嗎？"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn" id="submitBtn">提交調查表</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 40px; background: #eee; color: #777;">
+        <p>&copy; 2026 PhilippineDreams 旅遊專案 | 探索海島之美</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
